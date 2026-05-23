@@ -2,7 +2,7 @@
 
 Deploy [Documenso](https://documenso.com) — the open-source DocuSign alternative — to [Railway](https://railway.com) in ~2–3 minutes. One click provisions the Documenso app, PostgreSQL, and Redis-backed BullMQ background jobs, with encryption secrets and service networking wired automatically.
 
-[![Deploy on Railway](https://railway.com/button.svg)](https://railway.com/deploy/9zG8rk)
+[![Deploy on Railway](https://railway.com/button.svg)](https://railway.com/deploy/documenso-background-jobs-supported)
 
 ## What's included
 

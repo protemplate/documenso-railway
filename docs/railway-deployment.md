@@ -26,7 +26,7 @@ Documenso is stateless: documents and signatures are stored in **PostgreSQL**, a
 
 Click **Deploy on Railway** and authenticate if prompted. The template provisions all three services and wires their connections automatically.
 
-[![Deploy on Railway](https://railway.com/button.svg)](https://railway.com/deploy/9zG8rk)
+[![Deploy on Railway](https://railway.com/button.svg)](https://railway.com/deploy/documenso-background-jobs-supported)
 
 ### 2. Configure SMTP
 
